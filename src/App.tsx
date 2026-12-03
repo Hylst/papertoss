@@ -613,7 +613,7 @@ export default function App() {
                 {fullscreen.isFullscreen ? "Réduire" : "Plein écran"}
               </button>
             </div>
-            <button className="hud-button !px-2 !py-1 text-[0.65rem] sm:!px-3 sm:!py-2 sm:text-sm" type="button" onClick={audio.toggle}>
+            <button className="hud-button !px-2 !py-1 text-[0.65rem] sm:!px-3 sm:!py-2 sm:text-sm" type="button" aria-label={audio.enabled ? "Couper le son" : "Activer le son"} aria-pressed={audio.enabled} onClick={audio.toggle}>
               {audio.enabled ? "🔊" : "🔇"}
             </button>
             <button className="hud-button !px-2 !py-1 text-[0.65rem] sm:!px-3 sm:!py-2 sm:text-sm" type="button" onClick={resetGame}>
