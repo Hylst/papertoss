@@ -21,7 +21,7 @@ import { useFullscreen } from "./hooks/useFullscreen";
 import type { CameraAngle, CameraTransform, GameState, Gesture, Level, PaperRender, PhysicsState, ShotResult } from "./types/game";
 import { clamp, meters } from "./utils/math";
 
-const CREDIT = "Créé par Hylst - Geoffroy avec l'aide d'une IA";
+const CREDIT = "Créé par Hylst - Geoffroy avec l'aide d'une IA · Graphismes générés par IA";
 
 const CAMERA_PRESETS: Record<CameraAngle, CameraTransform> = {
   ready: { perspective: 900, rotateX: 18, rotateY: 0, scale: 1, translateY: 0, translateX: 0 },
@@ -733,7 +733,7 @@ export default function App() {
           Glissez vers le haut. Compensez latéralement le vent.
         </div>
 
-        <div className="pointer-events-none absolute bottom-2 left-1/2 z-10 -translate-x-1/2 text-center text-[0.6rem] font-semibold uppercase tracking-widest text-slate-500/50">
+        <div className="pointer-events-none absolute bottom-2 left-1/2 z-10 -translate-x-1/2 text-center text-[0.6rem] font-semibold tracking-widest text-slate-500/50">
           {CREDIT}
         </div>
       </section>
